@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>picture hasil komunitas kami </title>
+    <style>
+        /* CSS untuk tampilan bertema alam */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #2d3436; 
+            background-image: linear-gradient(135deg, #1b4332 0%, #081c15 100%); 
+            margin: 0; 
+            padding: 20px; 
+            display: flex; 
+            justify-content: center; 
+            min-height: 100vh;
+        }
+
+        .container { 
+            background: white; 
+            width: 100%; 
+            max-width: 650px; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+            text-align: center; 
+        }
+
+        header h1 { 
+            color: #1b4332; 
+            margin-bottom: 5px; 
+        }
+
+        nav { 
+            margin-bottom: 20px; 
+            font-weight: bold; 
+        }
+
+        nav a { 
+            text-decoration: none; 
+            color: #2d6a4f; 
+            margin: 0 10px; 
+        }
+
+        /* Desain Label Judul Modul */
+        h3 { 
+            background: #40916c; 
+            color: white; 
+            padding: 10px; 
+            border-radius: 5px; 
+            margin-top: 30px; 
+            font-size: 0.9em;
+            text-transform: uppercase;
+            text-align: left;
+        }
+        
+        /* Pengaturan agar Gambar dan Video Responsif */
+        img, video { 
+            max-width: 100%; 
+            height: auto; 
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        audio { 
+            width: 100%; 
+            margin-top: 10px; 
+        }
+
+        hr { border: 0; border-top: 2px solid #d8f3dc; margin: 15px 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>tech community </h1>
+        <hr>
+        <nav>
+            <a href="#">Beranda</a> | <a href="#">Eksplorasi</a> | <a href="#">Tentang Kami</a>
+        </nav>
+    </header>
+
+    <h3>VIDEO PEMANDANGAN GUNUNG</h3>
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Browser anda tidak mendukung tag video.
+    </video>
+
+    <h3>SUARA VIBES ALAM</h3>
+    <audio controls>
+        <source src="suara alam.mp4" type="audio/mpeg">
+        Browser anda tidak mendukung tag audio.
+    </audio>
+
+    <h3>GAMBAR RESPONSIVE GUNUNG</h3>
+    <img src="Gunung.jpg" alt="Pemandangan Alam Gunung">
+</div>
+
+<script>
+    // Alert sesuai instruksi Gambar 7.15 di Modul
+    alert("Selamat Datang di Halaman Multimedia - hasil karya komunitas kami!");
+</script>
+
+</body>
+</html>

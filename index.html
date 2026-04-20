@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Community </title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f1922 0%, #1a2a3f 100%);
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* Navigasi */
+        .navbar {
+            background: rgba(26, 42, 63, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(74, 222, 128, 0.2);
+            padding: 0 24px;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #4ade80;
+            text-decoration: none;
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            color: #9bb7d4;
+            text-decoration: none;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: #4ade80;
+            color: #1a2a3f;
+        }
+
+        /* Konten Utama */
+        .container {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        /* Avatar dengan Foto */
+        .avatar {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 24px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid rgba(74, 222, 128, 0.4);
+            box-shadow: 0 0 30px rgba(74, 222, 128, 0.2);
+            background: linear-gradient(135deg, #2d5a35, #1a3d1e);
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Nama */
+        .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .name span {
+            color: #4ade80;
+            font-style: italic;
+            display: inline-block;
+        }
+
+        /* Subtitle */
+        .subtitle {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 8px;
+        }
+
+        .subtitle span {
+            color: #d4a843;
+            font-weight: 500;
+        }
+
+        /* NIM */
+        .nim {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+            margin-bottom: 32px;
+        }
+
+        /* Tombol */
+        .buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #4ade80;
+            color: #1a2a3f;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(74, 222, 128, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #4ade80;
+            color: #4ade80;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .btn-outline:hover {
+            background: #4ade80;
+            color: #1a2a3f;
+        }
+        
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 24px;
+            background: rgba(0,0,0,0.3);
+            color: #9bb7d4;
+            font-size: 0.8rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Pusat Informasi ✦</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="form.html">Form</a>
+                <a href="assets.html">asset</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Utama -->
+    <div class="container">
+        <!-- Avatar dengan FOTO -->
+        <div class="avatar">
+            <img src="Gunung.jpg" >
+        </div>
+
+        <!-- Nama -->
+        <h1 class="name">Tech Community  <span></h1>
+
+        <!-- Subtitle -->
+        <p class="subtitle"> komunitas Mahasiswi <span>Teknologi Informasi</span> · Universitas Muhammadiyah Yogyakarta</p>
+
+        <!-- Tombol -->
+        <div class="buttons">
+            <a href="form.html" class="btn-outline">Contact Form</a>
+            <a href="assest" class="btn-outline">assets</a>
+        </div>
+          <a href="https://wa.me/0822264248269" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <footer>
+        <p>© 2026 Tech Community · Teknologi Informasi UMY</p>
+    </footer>
+</body>
+</html>

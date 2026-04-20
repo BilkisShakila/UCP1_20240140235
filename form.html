@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Kontak |  TECH COMMUNITY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="assets.html">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"> tech Comunity ✦</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="form.html" class="active">Form</a>
+                <a href="assets.html" class="active">assets</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="page-header">
+            <h1 class="page-title">Contact <span>Form</span></h1>
+            <p class="page-subtitle">Hubungi kami melalui form di bawah ini</p>
+        </div>
+
+        <div class="form-wrapper">
+            <div class="form-card">
+                <div class="form-header">
+                    <div class="form-icon">📧</div>
+                    <h2>Kirim Pesan</h2>
+                    <p>Isi form berikut untuk melakukan registrasi </p>
+                </div>
+
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nohp">Nomor Telepon</label>
+                        <input type="tel" id="nohp" name="nohp" placeholder="0812-3456-7890">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subjek">Subjek <span class="required">*</span></label>
+                        <input type="text" id="subjek" name="subjek" placeholder="Subjek pesan" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pesan">Pesan <span class="required">*</span></label>
+                        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="subscribe" value="yes">
+                            <span>Ingin mendapatkan update terbaru dari komunitas </span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pesan ✨</button>
+                </form>
+
+                <div class="form-footer">
+                    <p>* Wajib diisi</p>
+                </div>
+            </div>
+
+            <!-- Info Kontak Tambahan -->
+            <div class="contact-info-card">
+                <h3>Informasi Lain</h3>
+                <div class="info-list">
+                    <div class="info-list-item">
+                        <span>📧</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>bilkis@umy.ac.id</p>
+                        </div>
+                    </div>
+                    <div class="info-list-item">
+                        <span>📱</span>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>(+62) 822264248269</p>
+                              <a href="https://wa.me/0822264248269" class="wa-float" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="info-list-item">
+                        <span>📷</span>
+                        <div>
+                            <strong>Instagram</strong>
+                            <p>@bilkisshakilaa_</p>
+                             <link href="https://www.instagram.com/bilkisshakilaa_/" rel="stylesheet">
+
+                        </div>
+                    </div>
+                    <div class="info-list-item">
+                        <span>💻</span>
+                        <div>
+                            <strong>GitHub</strong>
+                            <p>github.com/bilkisshakila</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 teach community· Teknologi Informasi UMY</p>
+    </footer>
+</body>
+</html>
